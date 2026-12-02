@@ -18,7 +18,7 @@ A full-stack **food delivery web app** built with Django. Users can sign up, log
 
 | Home | Menu | Cart |
 |---|---|---|
-| ![Home]() | ![Menu]() | ![Cart]() |
+| ![Home](output/home.png) | ![Menu](output/menu.png) | ![Cart](output/cart.png) |
 
 *(Add screenshots to a `screenshots/` folder.)*
 
