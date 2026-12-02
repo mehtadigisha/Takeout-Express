@@ -20,8 +20,6 @@ A full-stack **food delivery web app** built with Django. Users can sign up, log
 |---|---|---|
 | ![Home](output/home.png) | ![Menu](output/menu.png) | ![Cart](output/cart.png) |
 
-*(Add screenshots to a `screenshots/` folder.)*
-
 ## 🧠 Tech Stack
 
 Python · Django · HTML · CSS · [add: SQLite/MySQL]
