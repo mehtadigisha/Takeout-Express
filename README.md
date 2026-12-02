@@ -1,79 +1,92 @@
-# Takeout Express
-Takeout Express is a food delivery application built with Django. It allows users to  view menus, place orders and see calories.
+# 🍔 Takeout Express
 
-# Requirements
-  + Python 3.7+
-  + Django 3.0+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 
-## Setup
+A full-stack **food delivery web app** built with Django. Users can sign up, log in, browse the menu, add items to a cart, place orders and see the **calories** of each dish.
 
-1. **Clone the repository**: Start by cloning this repository to your local machine.
+## ✨ Features
 
-    ```bash
-    git clone <repository_url>
-    ```
+- 🔐 User registration and login [add: OTP verification, if implemented]
+- 🍽️ Browse restaurant menu
+- 🛒 Add to cart and place orders
+- 🔥 Calorie information for every food item
+- 🛠️ Django admin panel for managing menu and orders
 
-2. **Navigate to the project directory**: Change into the project directory.
+## 🖼️ Screenshots
 
-    ```bash
-    cd <project_directory>
-    ```
+| Home | Menu | Cart |
+|---|---|---|
+| ![Home]() | ![Menu]() | ![Cart]() |
 
-3. **Create a virtual environment**: This step is optional but recommended for isolating your project's dependencies.
+*(Add screenshots to a `screenshots/` folder.)*
 
-    ```bash
-    python -m venv venv
-    ```
+## 🧠 Tech Stack
 
-4. **Activate the virtual environment**: Depending on your operating system, use the following commands to activate the virtual environment:
+Python · Django · HTML · CSS · [add: SQLite/MySQL]
 
-    - **On Windows**:
+## 📋 Requirements
 
-        ```bash
-        venv\Scripts\activate
-        ```
+- Python 3.7+
+- Django 3.0+
 
-    - **On macOS/Linux**:
+## 🚀 Setup
 
-        ```bash
-        source venv/bin/activate
-        ```
+**1. Clone the repository**
 
-5. **Install dependencies**: Install the required packages using `requirements.txt`.
+```bash
+git clone https://github.com/mehtadigisha/Takeout-Express.git
+cd Takeout-Express
+```
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+**2. Create and activate a virtual environment** (recommended)
 
+```bash
+python -m venv venv
 
-6. **Set up the database**: Create the OTP model and apply migrations to set up the database.
+# Windows
+venv\Scripts\activate
 
-    - **Create migrations**:
+# macOS / Linux
+source venv/bin/activate
+```
 
-        ```bash
-        python manage.py makemigrations
-        ```
+**3. Install dependencies**
 
-    - **Apply migrations**:
+```bash
+pip install -r requirements.txt
+```
 
-        ```bash
-        python manage.py migrate
-        ```
+**4. Set up the database**
 
-    - **Create a superuser**:
-  
-        ```bash
-          python manage.py migrate
-        ```
+```bash
+python manage.py makemigrations
+python manage.py migrate
+```
 
-7. **Run the development server**: Start the Django development server to test the application.
+**5. Create an admin user**
 
-    ```bash
-    python manage.py runserver
-    ```
+```bash
+python manage.py createsuperuser
+```
 
-8. **Access the application**:
+**6. Run the development server**
 
-    ```bash
-   Open your web browser and go to http://localhost:8000.
-    ```
+```bash
+python manage.py runserver
+```
+
+**7. Open the app** at http://localhost:8000
+
+## 🛣️ Future Improvements
+
+- [ ] Online payments (Stripe test mode)
+- [ ] REST API with Django REST Framework
+- [ ] Order tracking and order history
+- [ ] Automated tests
+- [ ] Deploy live (Render / Railway)
+
+## 👩‍💻 Author
+
+**Digisha Mehta** · [GitHub](https://github.com/mehtadigisha) · [LinkedIn](https://www.linkedin.com/in/digishamehta10102003/)
